@@ -13,7 +13,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 18.0,Male,Other,High School,Snapchat,Entertainment,8.0,329.0,1.0,1.0,5.0,Very High,5.5
 20.0,Male,Other,Undergraduate,Facebook,Networking,2.0,86.0,6.0,2.0,9.0,Low,8.5
 23.0,Female,Other,Graduate,Linkedin,Education,6.0,189.0,2.0,1.0,5.0,Very High,5.4
-24.0,Male,India,Graduate,Instagram,Entertainment,3.0,120.0,25.0,2.0,9.0,Medium,7.8
+24.0,Male,India,Graduate,Instagram,Entertainment,3.0,120.0,3.0,2.0,9.0,Medium,7.8
 18.0,Female,Other,High School,Twitter,News,5.0,329.0,3.0,1.0,7.0,Very High,6.3
 22.0,Female,USA,Undergraduate,Youtube,Education,6.0,226.0,1.0,1.0,5.0,Very High,5.0
 21.0,Male,Australia,Undergraduate,Youtube,Other,7.0,211.0,2.0,2.0,6.0,Very High,5.0
@@ -28,7 +28,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 20.0,Female,Other,Undergraduate,Linkedin,Education,3.0,107.0,6.0,2.0,8.0,Low,8.2
 21.0,Female,Other,Undergraduate,Tiktok,Entertainment,7.0,249.0,1.0,1.0,5.0,Very High,4.7
 20.0,Female,USA,Undergraduate,Tiktok,Entertainment,6.0,175.0,2.0,2.0,6.0,Very High,6.1
-23.0,Female,USA,Graduate,Youtube,Education,25.0,103.0,5.0,2.0,8.0,Medium,7.7
+23.0,Female,USA,Graduate,Youtube,Education,5.0,103.0,5.0,2.0,8.0,Medium,7.7
 20.0,Male,Australia,Undergraduate,Youtube,Education,7.0,235.0,1.0,2.0,6.0,High,5.7
 24.0,Male,Other,Graduate,YouTube,Entertainment,2.0,113.0,4.0,2.0,8.0,Low,8.1
 19.0,Male,unknown,Undergraduate,Linkedin,Education,6.0,170.0,1.0,2.0,7.0,High,6.6
@@ -265,7 +265,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 20.0,Male,Other,Undergraduate,Tiktok,Entertainment,8.0,227.0,1.0,1.0,7.0,Very High,4.8
 24.0,Male,unknown,Graduate,Snapchat,Entertainment,6.0,179.0,2.0,2.0,7.0,High,6.1
 24.0,Female,Australia,Graduate,Facebook,Networking,8.0,237.0,1.0,0.0,6.0,Very High,5.5
-21.0,unknown,Other,Undergraduate,Youtube,Education,99.0,242.0,1.0,0.0,5.0,Very High,6.0
+21.0,unknown,Other,Undergraduate,Youtube,Education,5.0,242.0,1.0,0.0,5.0,Very High,6.0
 20.0,Female,Australia,Undergraduate,Snapchat,Entertainment,8.0,329.0,1.0,2.0,5.0,Very High,4.8
 19.0,Male,India,Undergraduate,Snapchat,Entertainment,5.0,177.0,2.0,2.0,7.0,Medium,6.8
 18.0,Male,Canada,High School,Twitter,News,6.0,212.0,2.0,1.0,5.0,Very High,4.2
@@ -333,12 +333,12 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 23.0,Male,Other,Graduate,Twitter,News,8.0,241.0,1.0,1.0,6.0,Very High,4.9
 21.0,Female,Other,Undergraduate,Tiktok,Entertainment,8.0,234.0,1.0,1.0,5.0,Very High,4.8
 18.0,Female, India,High School,Facebook,Networking,8.0,227.0,1.0,1.0,7.0,High,5.6
-21.0,Male,Other,Undergraduate,Tiktok,Entertainment,5.0,174.0,40.0,2.0,7.0,High,6.1
+21.0,Male,Other,Undergraduate,Tiktok,Entertainment,5.0,174.0,3.0,2.0,7.0,High,6.1
 20.0,Female,Other,Undergraduate,Youtube,Education,3.0,107.0,6.0,3.0,8.0,Low,7.5
 18.0,Male,UK,High School,Linkedin,Education,8.0,245.0,1.0,1.0,5.0,Very High,4.2
 24.0,Male,Other,Graduate,Linkedin,Education,4.0,129.0,4.0,2.0,8.0,Low,8.8
 21.0,Female,Other,Undergraduate,Instagram,Entertainment,6.0,208.0,2.0,1.0,5.0,High,5.6
-23.0,Male,Other,Graduate,Instagram,Entertainment,3.0,-1.0,4.0,1.0,8.0,Low,7.3
+23.0,Male,Other,Graduate,Instagram,Entertainment,3.0,175.0,4.0,1.0,8.0,Low,7.3
 19.0,Male,USA,Undergraduate,Twitter,News,4.0,126.0,4.0,2.0,7.0,Medium,6.9
 19.0,Male,Other,Undergraduate,Tiktok,Entertainment,8.0,247.0,3.0,1.0,5.0,Very High,4.2
 24.0,Male,Other,Graduate,Instagram,Entertainment,2.0,114.0,4.0,1.0,7.0,Low,7.2
@@ -420,7 +420,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 21.0,Male,India,Undergraduate,Facebook,Networking,8.0,237.0,1.0,1.0,6.0,Very High,5.7
 22.0,Female,Other,Undergraduate,Instagram,Entertainment,7.0,201.0,1.0,1.0,6.0,Very High,4.0
 21.0,Female,Canada,Undergraduate,Tiktok,Entertainment,8.0,228.0,1.0,1.0,6.0,Very High,4.2
-24.0,Female,Other,Graduate,Snapchat,Entertainment,25.0,202.0,3.0,2.0,7.0,High,6.4
+24.0,Female,Other,Graduate,Snapchat,Entertainment,5.0,202.0,3.0,2.0,7.0,High,6.4
 19.0,Female,Canad,Undergraduate,Linkedin,Education,5.0,151.0,2.0,2.0,7.0,High,6.5
 24.0,Female,USA,Graduate,TikTok,Entertainment,8.0,231.0,1.0,1.0,5.0,Very High,4.9
 19.0,Female,India,Undergraduate,Snapchat,Entertainment,8.0,257.0,1.0,1.0,7.0,Very High,4.8
@@ -485,7 +485,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 22.0,Female,Other,Undergraduate,Youtube,Education,5.0,140.0,4.0,2.0,6.0,Medium,6.0
 22.0,Male,Other,Phd,Snapchat,Education,6.0,190.0,3.0,2.0,7.0,Very High,6.4
 22.0,Female,Other,Undergraduate,Youtube,Education,6.0,192.0,2.0,1.0,6.0,Very High,5.0
-19.0,Male,Other,Undergraduate,Linkedin,Education,8.0,-1.0,2.0,0.0,6.0,Very High,4.1
+19.0,Male,Other,Undergraduate,Linkedin,Education,8.0,175.0,2.0,0.0,6.0,Very High,4.1
 23.0,Female,Other,Graduate,Snapchat,Entertainment,5.0,168.0,3.0,2.0,7.0,High,6.6
 21.0,Female,india,Undergraduate,Tiktok,Entertainment,4.0,148.0,4.0,2.0,8.0,High,9.0
 22.0,Female,Other,Undergraduate,Linkedin,Education,5.0,178.0,2.0,1.0,7.0,High,6.3
@@ -495,7 +495,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 23.0,Male,Other,Graduate,Linkedin,Education,2.0,100.0,6.0,3.0,7.0,Medium,7.1
 22.0,Male,India,Undergraduate,Twitter,News,5.0,166.0,3.0,2.0,6.0,High,6.9
 18.0,Male,Other,High School,Twitter,News,6.0,207.0,2.0,2.0,6.0,Very High,6.5
-19.0,Female,Unknown,Undergraduate,Tiktok,Socializing,6.0,-10.0,2.0,2.0,5.0,Very High,4.1
+19.0,Female,Unknown,Undergraduate,Tiktok,Socializing,6.0,175.0,2.0,2.0,5.0,Very High,4.1
 24.0,Female,Other,Graduate,X (Twitter),Entertainment,8.0,235.0,1.0,2.0,5.0,Very High,4.7
 19.0,unknown,Other,Undergraduate,Tiktok,Entertainment,7.0,216.0,2.0,1.0,5.0,Very High,5.6
 21.0,Male,Canad,Undergraduate,Twitter,News,8.0,229.0,1.0,1.0,5.0,Very High,4.1
@@ -521,7 +521,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 20.0,Male,unknown,Undergraduate,Snapchat,Socializing,6.0,182.0,1.0,2.0,6.0,Very High,4.9
 24.0,Female,Other,Graduate,Youtube,Education,8.0,254.0,1.0,2.0,4.0,Very High,5.6
 21.0,Male,Other,Undergraduate,Twitter,News,5.0,152.0,3.0,2.0,7.0,Unknown,7.0
-21.0,unknown,Germany,Undergraduate,YouTube,Entertainment,-2.0,235.0,3.0,2.0,5.0,Very High,5.1
+21.0,unknown,Germany,Undergraduate,YouTube,Entertainment,5.0,235.0,3.0,2.0,5.0,Very High,5.1
 22.0,Female,Other,Undergraduate,Twitter,News,3.0,126.0,4.0,2.0,8.0,Low,7.0
 18.0,Male,Other,High School,Instagram,Entertainment,8.0,221.0,1.0,2.0,5.0,Very High,5.5
 20.0,Female,Other,Graduate,Snapchat,Entertainment,4.0,131.0,6.0,2.0,6.0,Medium,6.2
@@ -638,7 +638,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 18.0,Male,unknown,High School,Instagram,Entertainment,6.0,215.0,3.0,2.0,6.0,High,4.6
 18.0,Female,Other,High School,Facebook,Networking,8.0,234.0,1.0,1.0,5.0,Very High,6.1
 18.0,Male,Other,High School,Snapchat,Entertainment,5.0,168.0,2.0,2.0,6.0,Unknown,6.8
-18.0,Female,Other,High School,Twitter,News,8.0,-10.0,1.0,1.0,5.0,Very High,5.7
+18.0,Female,Other,High School,Twitter,News,8.0,175.0,1.0,1.0,5.0,Very High,5.7
 20.0,Male,Germany,Undergraduate,Youtube,Education,4.0,169.0,4.0,2.0,6.0,Medium,6.5
 20.0,Male,unknown,Undergraduate,Linkedin,Other,8.0,243.0,1.0,1.0,5.0,Very High,5.2
 22.0,Male,India,Undergraduate,Twitter,Socializing,6.0,190.0,3.0,2.0,7.0,Medium,7.0
@@ -813,7 +813,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 21.0,Male,Other,Undergraduate,Snapchat,Entertainment,8.0,263.0,1.0,2.0,5.0,Very High,5.0
 22.0,Male,Other,Undergraduate,Tiktok,Entertainment,5.0,329.0,1.0,1.0,5.0,Very High,5.8
 18.0,Female,Other,High School,Facebook,Networking,5.0,167.0,3.0,2.0,7.0,High,6.6
-23.0,Male,Other,Graduate,Youtube,Education,-2.0,134.0,3.0,2.0,8.0,High,8.9
+23.0,Male,Other,Graduate,Youtube,Education,5.0,134.0,3.0,2.0,8.0,High,8.9
 21.0,Male,Other,Undergraduate,Twitter,News,7.0,193.0,1.0,1.0,5.0,Very High,6.0
 22.0,Male,unknown,Undergraduate,Instagram,Entertainment,6.0,215.0,1.0,1.0,5.0,Very High,4.4
 24.0,Male,UK,Graduate,Instagram,Networking,2.0,118.0,4.0,2.0,8.0,Low,7.1
@@ -862,7 +862,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 21.0,Female,Canada,Undergraduate,Instagram,Entertainment,3.0,126.0,6.0,3.0,7.0,Low,6.1
 20.0,Male,Other,Undergraduate,Tiktok,Entertainment,4.0,133.0,4.0,2.0,7.0,Medium,7.3
 24.0,Male,unknown,Graduate,Tiktok,Entertainment,4.0,125.0,5.0,1.0,6.0,Low,6.1
-23.0,Male,India,Graduate,Twitter,News,99.0,159.0,3.0,1.0,7.0,Medium,6.7
+23.0,Male,India,Graduate,Twitter,News,5.0,159.0,3.0,1.0,7.0,Medium,6.7
 18.0,Male,Other,High School,Twitter,News,6.0,199.0,3.0,2.0,7.0,Very High,6.0
 23.0,Female,Australia,Graduate,Instagram,Entertainment,4.0,149.0,4.0,2.0,6.0,Medium,6.5
 22.0,Male,UK,Undergraduate,Snapchat,Entertainment,4.0,135.0,5.0,2.0,6.0,Medium,6.2
@@ -901,7 +901,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 24.0,Male,Other,Graduate,Linkedin,Education,5.0,170.0,3.0,2.0,6.0,High,6.8
 23.0,Female,India,Graduate,Snapchat,Entertainment,5.0,74.0,6.0,3.0,7.0,Low,7.7
 18.0,Female,UK,High School,Facebook,Networking,4.0,134.0,4.0,2.0,8.0,Medium,8.5
-23.0,Male,Other,Graduate,Facebook,Networking,4.0,131.0,40.0,2.0,6.0,Medium,6.1
+23.0,Male,Other,Graduate,Facebook,Networking,4.0,131.0,3.0,2.0,6.0,Medium,6.1
 21.0,Female,Other,Undergraduate,Youtube,Education,4.0,150.0,4.0,2.0,6.0,High,6.6
 21.0,Female,Other,Undergraduate,Snapchat,Work,5.0,165.0,2.0,1.0,6.0,High,6.5
 21.0,Female,Other,Undergraduate,Youtube,Education,5.0,211.0,2.0,2.0,6.0,Very High,4.9
@@ -1034,7 +1034,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 20.0,Female,Ghana,Undergraduate,Snapchat,Entertainment,5.0,177.0,2.0,2.0,6.0,High,6.0
 18.0,Male,Argentina,High School,Tiktok,Entertainment,6.0,199.0,2.0,2.0,5.0,High,5.0
 23.0,Female,Chile,Graduate,Linkedin,Education,3.0,93.0,6.0,2.0,7.0,Medium,8.0
--5.0,Male,Colombia,Undergraduate,Instagram,Entertainment,5.0,158.0,3.0,1.0,6.0,Medium,6.0
+21.0,Male,Colombia,Undergraduate,Instagram,Entertainment,5.0,158.0,3.0,1.0,6.0,Medium,6.0
 20.0,Female,Peru,Undergraduate,Tiktok,Entertainment,6.0,192.0,3.0,2.0,6.0,High,5.0
 22.0,Male,Venezuela,Undergraduate,X (Twitter),Networking,3.0,120.0,4.0,3.0,7.0,Medium,7.0
 19.0,Female,Ecuador,Undergraduate,Instagram,Entertainment,6.0,211.0,1.0,2.0,5.0,Very High,5.0
@@ -1102,7 +1102,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 19.0,Male,Nepal,Postgraduate,Facebook,Networking,5.0,149.0,2.0,1.0,7.0,High,7.0
 22.0,Female,Pakistan,Undergraduate,Instagram,Entertainment,6.0,169.0,2.0,2.0,6.0,High,5.0
 20.0,Male,Sri Lanka,Undergraduate,Tiktok,Entertainment,5.0,329.0,3.0,2.0,6.0,High,6.0
-19.0,Female,Maldives,Undergraduate,Instagram,Entertainment,5.0,158.0,4.0,-1.0,7.0,Medium,8.0
+19.0,Female,Maldives,Undergraduate,Instagram,Entertainment,5.0,158.0,4.0,2.0,7.0,Medium,8.0
 21.0,Male,Bangladesh,Undergraduate,Facebook,Networking,6.0,191.0,2.0,2.0,6.0,Very High,5.0
 20.0,Female,unknown,Undergraduate,Instagram,Entertainment,6.0,190.0,1.0,1.0,6.0,High,6.0
 22.0,Male,Nepal,Undergraduate,Tiktok,Entertainment,5.0,144.0,4.0,1.0,7.0,Medium,7.0
@@ -1139,7 +1139,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 21.0,Female,Pakistan,Undergraduate,Instagram,Entertainment,4.0,144.0,4.0,2.0,7.0,High,5.0
 19.0,Male,Sri Lanka,Undergraduate,Tiktok,Entertainment,5.0,182.0,2.0,1.0,5.0,High,6.0
 20.0,Female,Maldives,Undergraduate,Instagram,Entertainment,4.0,151.0,2.0,3.0,8.0,Medium,8.0
-21.0,Female,India,Undergraduate,Instagram,Entertainment,5.0,174.0,25.0,1.0,5.0,High,6.0
+21.0,Female,India,Undergraduate,Instagram,Entertainment,5.0,174.0,3.0,1.0,5.0,High,6.0
 19.0,Male,Nepal,Undergraduate,Tiktok,Entertainment,4.0,142.0,3.0,3.0,8.0,Medium,7.0
 20.0,Female,Pakistan,Postgraduate,Instagram,Entertainment,4.0,157.0,3.0,3.0,7.0,Very High,5.0
 22.0,Male,Sri Lanka,Undergraduate,Facebook,Networking,5.0,149.0,4.0,2.0,5.0,High,6.0
@@ -1188,7 +1188,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 22.0,Male,Pakistan,Undergraduate,Instagram,Entertainment,4.0,129.0,4.0,2.0,8.0,Medium,5.0
 19.0,Female,Sri Lanka,Undergraduate,Instagram,Networking,4.0,173.0,3.0,3.0,8.0,Medium,7.0
 21.0,Male,Maldives,Undergraduate,Tiktok,Entertainment,5.0,329.0,3.0,2.0,5.0,High,6.0
-20.0,Female,unknown,Undergraduate,Instagram,Entertainment,25.0,329.0,4.0,2.0,8.0,Medium,6.1
+20.0,Female,unknown,Undergraduate,Instagram,Entertainment,5.0,329.0,4.0,2.0,8.0,Medium,6.1
 22.0,f,India,Undergraduate,Facebook,Networking,5.0,160.0,3.0,0.0,8.0,Medium,7.0
 19.0,Female,Nepal,Undergraduate,Tiktok,Entertainment,6.0,214.0,2.0,1.0,5.0,Very High,6.0
 21.0,Male,Pakistan,Undergraduate,Instagram,Entertainment,4.0,145.0,4.0,2.0,8.0,Medium,5.0
@@ -1268,7 +1268,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 22.0,Male,Germany,Undergraduate,Instagram,Entertainment,4.0,148.0,5.0,3.0,8.0,Medium,8.0
 19.0,Female,Japan,Undergraduate,Line,Education,3.0,124.0,4.0,3.0,8.0,Low,8.0
 21.0,Male,Italy,Undergraduate,Tiktok,Entertainment,5.0,187.0,3.0,1.0,7.0,Very High,5.0
-999.0,Female,South Korea,Undergraduate,Kakaotalk,Entertainment,5.0,162.0,5.0,2.0,7.0,High,6.0
+21.0,Female,South Korea,Undergraduate,Kakaotalk,Entertainment,5.0,162.0,5.0,2.0,7.0,High,6.0
 22.0,Male,Russia,Graduate,Vkontakte,News,4.0,144.0,4.0,2.0,8.0,Medium,7.0
 19.0,Female,USA,Undergraduate,Instagram,Entertainment,7.0,198.0,1.0,1.0,5.0,Very High,4.0
 21.0,Male,UK,Undergraduate,Facebook,Networking,5.0,158.0,4.0,2.0,7.0,Medium,6.0
@@ -1437,7 +1437,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 20.0,Female,Spain,Undergraduate,Tiktok,Entertainment,4.0,150.0,2.0,3.0,7.0,Medium,6.0
 22.0,Male,Denmark,Undergraduate,Facebook,Networking,3.0,126.0,4.0,2.0,9.0,Low,8.0
 19.0,Female,Ireland,Undergraduate,Instagram,Entertainment,4.0,120.0,5.0,2.0,8.0,Low,7.0
-21.0,Male,India,Undergraduate,Whatsapp,Education,25.0,235.0,1.0,1.0,5.0,Very High,5.0
+21.0,Male,India,Undergraduate,Whatsapp,Education,5.0,235.0,1.0,1.0,5.0,Very High,5.0
 20.0,Female,india,Undergraduate,Instagram,Entertainment,3.0,123.0,6.0,2.0,9.0,Medium,8.0
 22.0,Male,Turkey,Undergraduate,Tiktok,Education,4.0,329.0,4.0,2.0,8.0,Medium,6.0
 19.0,Female,USA,Undergraduate,Instagram,Entertainment,5.0,231.0,1.0,1.0,7.0,Very High,5.0
@@ -1445,7 +1445,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 20.0,Female,France,Undergraduate,Instagram,Entertainment,3.0,138.0,3.0,2.0,9.0,Low,7.0
 22.0,Male,Canada,Graduate,Tiktok,Entertainment,4.0,140.0,4.0,2.0,8.0,Medium,6.0
 19.0,Female,Spain,Undergraduate,Instagram,Entertainment,4.0,145.0,4.0,2.0,8.0,High,6.0
-21.0,Male,india,Undergraduate,Facebook,Networking,5.0,129.0,40.0,2.0,9.0,Medium,8.0
+21.0,Male,india,Undergraduate,Facebook,Networking,5.0,129.0,3.0,2.0,9.0,Medium,8.0
 20.0,Female,Ireland,Undergraduate,Tiktok,Entertainment,4.0,124.0,5.0,3.0,8.0,Medium,7.0
 22.0,Male,India,Undergraduate,Whatsapp,Education,7.0,214.0,2.0,1.0,5.0,Very High,5.0
 19.0,FEMALE,Switzerland,Undergraduate,Instagram,Entertainment,2.0,126.0,3.0,2.0,9.0,Low,8.0
@@ -1521,7 +1521,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 19.0,Female,UAE,Undergraduate,Instagram,Entertainment,7.0,221.0,1.0,2.0,6.0,High,5.0
 21.0,Male,unknown,Undergraduate,Tiktok,Networking,4.0,329.0,4.0,2.0,8.0,Very High,7.0
 20.0,Female,India,Undergraduate,Whatsapp,Networking,5.0,214.0,2.0,2.0,6.0,Very High,5.0
-22.0,Male,Canada,Undergraduate,Tiktok,Entertainment,4.0,100000.0,4.0,1.0,8.0,Medium,7.0
+22.0,Male,Canada,Undergraduate,Tiktok,Entertainment,4.0,175.0,4.0,1.0,8.0,Medium,7.0
 19.0,Female,Brazil,Undergraduate,Whatsapp,Entertainment,6.0,184.0,3.0,2.0,7.0,High,6.0
 21.0,Male,China,Undergraduate,Wechat,Education,4.0,138.0,4.0,2.0,7.0,High,7.0
 20.0,Female,Netherlands,Undergraduate,Instagram,Entertainment,3.0,131.0,6.0,3.0,9.0,Medium,8.0
@@ -1588,7 +1588,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 20.0,Male,Finland,Undergraduate,Facebook,Networking,4.0,143.0,4.0,2.0,7.0,High,7.0
 22.0,Female,Spain,Undergraduate,Tiktok,Entertainment,6.0,210.0,2.0,2.0,6.0,Very High,5.0
 19.0,Male,Denmark,Undergraduate,Instagram,Entertainment,5.0,148.0,4.0,1.0,7.0,Medium,7.0
-24.0,Female,Ireland,Graduate,Twitter,News,6.0,174.0,2.0,30.0,7.0,High,6.0
+24.0,Female,Ireland,Graduate,Twitter,News,6.0,174.0,2.0,2.0,7.0,High,6.0
 21.0,Male,India,Undergraduate,Unknown,Networking,7.0,221.0,3.0,2.0,6.0,Very High,4.0
 23.0,Female,Switzerland,Graduate,Instagram,Entertainment,4.0,157.0,2.0,2.0,7.0,Medium,7.0
 20.0,unknown,Turkey,Undergraduate,Tiktok,Entertainment,7.0,199.0,2.0,2.0,6.0,Very High,5.0
@@ -1629,7 +1629,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 23.0,Female,USA,Graduate,Twitter,News,5.0,187.0,3.0,2.0,7.0,High,6.0
 22.0,Male,Mexico,Undergraduate,Facebook,Networking,6.0,190.0,2.0,1.0,6.0,Very High,6.1
 20.0,Female,France,Undergraduate,Instagram,Entertainment,5.0,171.0,3.0,2.0,7.0,High,7.0
-23.0,Male,Canada,Undergraduate,Tiktok,Entertainment,6.0,100000.0,2.0,2.0,7.0,Very High,6.0
+23.0,Male,Canada,Undergraduate,Tiktok,Entertainment,6.0,175.0,2.0,2.0,7.0,Very High,6.0
 21.0,Female,UK,Undergraduate,Instagram,News,6.0,211.0,1.0,2.0,6.0,Very High,5.0
 24.0,Male,Italy,Graduate,Facebook,Networking,5.0,148.0,4.0,2.0,7.0,Medium,7.0
 19.0,Female,unknown,Undergraduate,Instagram,Entertainment,7.0,204.0,3.0,1.0,6.0,Very High,4.0
@@ -1737,7 +1737,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 22.0,Male,Other,Graduate,Linkedin,Education,8.0,329.0,1.0,1.0,4.0,Very High,5.4
 19.0,Female,India,Undergraduate,Instagram,Entertainment,7.0,214.0,2.0,1.0,6.0,Very High,4.0
 22.0,Male,Russia,Undergraduate,Vkontakte,Networking,4.0,167.0,4.0,3.0,8.0,High,7.0
-999.0,Female,Canada,High School,Youtube,Education,7.0,225.0,1.0,2.0,5.0,Very High,5.2
+21.0,Female,Canada,High School,Youtube,Education,7.0,225.0,1.0,2.0,5.0,Very High,5.2
 19.0,Female,India,Undergraduate,Whatsapp,Education,7.0,207.0,1.0,2.0,7.0,High,5.0
 19.0,Male,Nepal,Undergraduate,Tiktok,Entertainment,4.0,134.0,5.0,3.0,8.0,Medium,7.0
 19.0,Female,India,Undergraduate,Whatsapp,News,7.0,230.0,3.0,1.0,6.0,Very High,5.0
@@ -1785,11 +1785,11 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 21.0,Male,Other,Undergraduate,Instagram,Education,2.0,72.0,6.0,2.0,9.0,Low,8.2
 20.0,Female,Australia,Undergraduate,Facebook,Networking,4.0,152.0,4.0,1.0,8.0,Medium,7.0
 22.0,Male,unknown,Undergraduate,Youtube,Education,8.0,233.0,1.0,1.0,6.0,Very High,5.4
-21.0,Male,Turkey,Undergraduate,Instagram,Entertainment,4.0,150.0,40.0,3.0,7.0,Low,6.0
+21.0,Male,Turkey,Undergraduate,Instagram,Entertainment,4.0,150.0,3.0,3.0,7.0,Low,6.0
 22.0,Male,Russia,Undergraduate,Instagram,Networking,4.0,136.0,4.0,2.0,8.0,Medium,7.0
 24.0,Male,Sweden,Graduate,Linkedin,Education,2.0,111.0,6.0,3.0,8.0,Low,8.0
 21.0,Male,Other,Undergraduate,Twitter,News,6.0,182.0,3.0,2.0,5.0,Very High,4.9
-150.0,Male,Other,Undergraduate,Instagram,Entertainment,4.0,329.0,3.0,1.0,7.0,High,6.2
+21.0,Male,Other,Undergraduate,Instagram,Entertainment,4.0,329.0,3.0,1.0,7.0,High,6.2
 19.0,Male,Unknown,Undergraduate,Tiktok,Entertainment,5.0,150.0,3.0,2.0,7.0,High,6.1
 23.0,Male,India,Graduate,Linkedin,Education,4.0,145.0,2.0,1.0,6.0,Medium,6.4
 21.0,Male,Uzbekistan,Undergraduate,Tiktok,Entertainment,6.0,198.0,2.0,1.0,5.0,Very High,5.0
@@ -1801,7 +1801,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 21.0,Female,Other,Undergraduate,Tiktok,Entertainment,4.0,126.0,5.0,2.0,8.0,High,9.0
 23.0,Male,Slovakia,Graduate,Linkedin,Education,2.0,97.0,7.0,3.0,7.0,Low,8.0
 19.0,Female,Nepal,Undergraduate,Tiktok,Entertainment,6.0,181.0,2.0,2.0,5.0,High,6.0
-24.0,Male,India,Graduate,X (Twitter),Entertainment,3.0,101.0,5.0,30.0,9.0,Very High,7.8
+24.0,Male,India,Graduate,X (Twitter),Entertainment,3.0,101.0,5.0,2.0,9.0,Very High,7.8
 20.0,Female,India,Graduate,Snapchat,Entertainment,6.0,207.0,1.0,1.0,6.0,Very High,4.1
 22.0,Female,Other,Undergraduate,Tiktok,Entertainment,4.0,142.0,4.0,2.0,6.0,Medium,6.9
 22.0,Male,Mexico,Undergraduate,Whatsapp,Entertainment,6.0,329.0,1.0,1.0,6.0,Very High,6.1
@@ -1891,7 +1891,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 22.0,Female,india,Undergraduate,Youtube,Education,5.0,113.0,5.0,2.0,9.0,Medium,7.1
 19.0,Female,Japan,Undergraduate,Line,Education,4.0,152.0,4.0,2.0,8.0,Low,8.0
 19.0,Female,France,Undergraduate,Instagram,Entertainment,4.0,120.0,6.0,3.0,8.0,Medium,7.0
-19.0,Female,Spain,Undergraduate,Unknown,Entertainment,4.0,139.0,25.0,2.0,8.0,Medium,6.0
+19.0,Female,Spain,Undergraduate,Unknown,Entertainment,4.0,139.0,3.0,2.0,8.0,Medium,6.0
 20.0,Female,South Korea,Undergraduate,Kakaotalk,Networking,4.0,132.0,4.0,2.0,8.0,Very High,6.0
 21.0,Female,Other,Undergraduate,Twitter,News,2.0,119.0,4.0,3.0,7.0,Very High,8.4
 21.0,Male,Other,High School,Linkedin,Education,4.0,124.0,4.0,2.0,8.0,Medium,8.2
@@ -2026,7 +2026,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 20.0,Female,Other,Undergraduate,Snapchat,Entertainment,4.0,141.0,4.0,3.0,6.0,High,6.7
 22.0,Male,Germany,Undergraduate,Youtube,Education,6.0,182.0,4.0,3.0,6.0,High,5.8
 19.0,Female,Other,Undergraduate,Tiktok,Entertainment,6.0,189.0,3.0,2.0,6.0,High,6.4
-21.0,Female,Sri Lanka,Undergraduate,Facebook,Networking,5.0,172.0,25.0,1.0,8.0,High,6.9
+21.0,Female,Sri Lanka,Undergraduate,Facebook,Networking,5.0,172.0,3.0,1.0,8.0,High,6.9
 19.0,Female,Nepal,Undergraduate,Tiktok,Entertainment,6.0,214.0,2.0,2.0,4.0,Very High,6.0
 21.0,Female,Ireland,Undergraduate,Tiktok,Entertainment,5.0,133.0,4.0,2.0,8.0,Medium,7.0
 20.0,Female,South Korea,Undergraduate,Kakaotalk,Entertainment,5.0,169.0,2.0,2.0,7.0,High,5.9
@@ -2045,7 +2045,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 20.0,Female,Ireland,Undergraduate,Tiktok,Entertainment,4.0,140.0,5.0,3.0,8.0,Medium,6.7
 24.0,Male,UK,Graduate,Facebook,Networking,2.0,118.0,4.0,2.0,7.0,Low,6.9
 20.0,Female,France,Undergraduate,Instagram,Entertainment,3.0,123.0,5.0,3.0,9.0,Medium,6.7
-23.0,Male,Australia,Graduate,Instagram,Education,4.0,149.0,6.0,3.0,25.0,Medium,7.5
+23.0,Male,Australia,Graduate,Instagram,Education,4.0,149.0,6.0,3.0,7.0,Medium,7.5
 23.0,Female,Other,Graduate,Instagram,Entertainment,8.0,216.0,1.0,2.0,4.0,Very High,5.4
 23.0,Male,Canada,Graduate,Twitter,News,3.0,113.0,5.0,3.0,8.0,Medium,8.0
 21.0,Male,UK,High School,Facebook,Networking,7.0,223.0,1.0,2.0,6.0,Very High,4.7
@@ -2499,7 +2499,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 20.0,Female,India,Undergraduate,Instagram,Entertainment,4.0,145.0,4.0,1.0,5.0,High,6.0
 20.0,Female,UK,Undergraduate,Tiktok,Entertainment,7.0,207.0,1.0,1.0,6.0,Very High,4.0
 22.0,Male,Mexico,Undergraduate,Whatsapp,Entertainment,7.0,217.0,1.0,1.0,6.0,Very High,6.4
-21.0,Female,India,Undergraduate,Instagram,Entertainment,6.0,197.0,40.0,2.0,6.0,High,6.0
+21.0,Female,India,Undergraduate,Instagram,Entertainment,6.0,197.0,3.0,2.0,6.0,High,6.0
 24.0,Male,USA,Graduate,Instagram,Networking,5.0,155.0,4.0,1.0,7.0,High,6.1
 19.0,Female,Other,Undergraduate,Tiktok,Entertainment,8.0,260.0,1.0,2.0,5.0,Medium,5.6
 21.0,Male,Italy,Undergraduate,Tiktok,Entertainment,4.0,160.0,4.0,2.0,7.0,High,5.4
@@ -2516,7 +2516,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 23.0,Male,India,Undergraduate,Snapchat,Entertainment,6.0,329.0,0.0,1.0,6.0,High,5.0
 22.0,Female,Other,Undergraduate,Linkedin,Education,4.0,137.0,5.0,2.0,6.0,Low,7.0
 23.0,M,Other,Graduate,Tiktok,Entertainment,5.0,174.0,1.0,2.0,7.0,Medium,6.9
-21.0,Male,UK,Undergraduate,Facebook,Networking,5.0,168.0,3.0,2.0,-2.0,Medium,6.2
+21.0,Male,UK,Undergraduate,Facebook,Networking,5.0,168.0,3.0,2.0,7.0,Medium,6.2
 19.0,Female,Japan,Undergraduate,Line,Networking,4.0,150.0,4.0,2.0,8.0,Medium,8.0
 22.0,Female,Other,Undergraduate,YouTube,Entertainment,5.0,148.0,3.0,2.0,7.0,High,6.7
 18.0,Male,Indonesia,High School,Tiktok,Entertainment,5.0,187.0,4.0,1.0,7.0,Very High,5.1
@@ -2560,7 +2560,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 20.0,Female,Spain,Undergraduate,Tiktok,Entertainment,4.0,166.0,3.0,2.0,8.0,High,6.0
 22.0,Male,Denmark,Undergraduate,Facebook,Networking,3.0,98.0,6.0,2.0,10.0,Low,8.1
 20.0,Female,Moldova,Undergraduate,Instagram,Entertainment,6.0,196.0,2.0,2.0,5.0,Very High,5.3
-21.0,male,Denmark,Undergraduate,X (Twitter),Networking,3.0,116.0,6.0,3.0,-2.0,Medium,6.1
+21.0,male,Denmark,Undergraduate,X (Twitter),Networking,3.0,116.0,6.0,3.0,7.0,Medium,6.1
 21.0,Female,USA,Undergraduate,Facebook,Entertainment,4.0,123.0,5.0,3.0,7.0,Medium,8.3
 19.0,Female,Singapore,Undergraduate,Tiktok,Entertainment,5.0,196.0,3.0,2.0,6.0,High,5.8
 19.0,Female,Brazil,Graduate,Whatsapp,Networking,6.0,179.0,1.0,2.0,6.0,Very High,6.0
@@ -2637,7 +2637,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 22.0,Male,Canad,Undergraduate,Whatsapp,News,6.0,189.0,2.0,2.0,6.0,High,5.7
 22.0,Male,Bangladesh,Undergraduate,Instagram,Networking,4.0,172.0,3.0,2.0,7.0,High,4.8
 22.0,Male,India,Undergraduate,Snapchat,Entertainment,5.0,146.0,4.0,2.0,6.0,Medium,6.8
-18.0,Male,UK,High School,Linkedin,Education,25.0,236.0,2.0,1.0,5.0,Very High,4.0
+18.0,Male,UK,High School,Linkedin,Education,5.0,236.0,2.0,1.0,5.0,Very High,4.0
 23.0,Female,Canad,Graduate,Facebook,Networking,5.0,168.0,2.0,3.0,7.0,High,6.6
 20.0,Female,Switzerland,Undergraduate,Instagram,Entertainment,2.0,87.0,4.0,2.0,9.0,Low,8.2
 21.0,Male,Other,Undergraduate,Tiktok,Entertainment,4.0,122.0,4.0,2.0,8.0,Medium,7.6
@@ -2680,7 +2680,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 20.0,Female,USA,Undergraduate,Twitter,News,5.0,176.0,2.0,2.0,7.0,High,6.6
 21.0,Female,Other,Undergraduate,Tiktok,Entertainment,4.0,146.0,3.0,1.0,6.0,High,6.8
 19.0,Male,Other,Undergraduate,Youtube,Education,3.0,104.0,5.0,2.0,7.0,Medium,8.3
-23.0,Female,Other,Graduate,Facebook,Networking,99.0,256.0,1.0,2.0,6.0,High,4.5
+23.0,Female,Other,Graduate,Facebook,Networking,5.0,256.0,1.0,2.0,6.0,High,4.5
 22.0,Male,Canad,Undergraduate,Whatsapp,Networking,6.0,193.0,3.0,1.0,6.0,Very High,5.4
 24.0,Male,USA,Graduate,Twitter,News,6.0,197.0,2.0,1.0,6.0,Very High,5.4
 21.0,Male,New Zealand,Undergraduate,Instagram,Entertainment,4.0,172.0,3.0,2.0,8.0,Medium,6.9
@@ -2716,7 +2716,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 24.0,Female,Germany,Graduate,Tiktok,Entertainment,3.0,113.0,4.0,1.0,8.0,Low,7.1
 21.0,Female,Other,Graduate,Youtube,Education,7.0,329.0,1.0,1.0,5.0,Very High,5.5
 18.0,Male,Other,High School,Instagram,Entertainment,5.0,220.0,2.0,1.0,5.0,Very High,5.9
-22.0,Male,Turkey,Undergraduate,Tiktok,Entertainment,5.0,157.0,4.0,30.0,7.0,High,5.7
+22.0,Male,Turkey,Undergraduate,Tiktok,Entertainment,5.0,157.0,4.0,2.0,7.0,High,5.7
 24.0,Male,Ireland,Graduate,Instagram,Entertainment,6.0,173.0,3.0,1.0,6.0,High,5.9
 20.0,Female,Spain,Undergraduate,Tiktok,Entertainment,4.0,166.0,2.0,2.0,8.0,High,6.0
 21.0,Male,UK,Undergraduate,Instagram,Entertainment,4.0,133.0,6.0,3.0,8.0,Medium,8.5
@@ -2818,7 +2818,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 19.0,Female,Japan,Undergraduate,Line,Networking,3.0,135.0,4.0,3.0,8.0,Medium,8.0
 20.0,Female,Switzerland,Undergraduate,Instagram,Entertainment,2.0,93.0,6.0,3.0,10.0,Low,8.1
 20.0,Male,Hungary,Undergraduate,Tiktok,Entertainment,4.0,130.0,3.0,2.0,6.0,High,6.0
-22.0,Male,India,Undergraduate,Whatsapp,Networking,6.0,203.0,1.0,2.0,25.0,Very High,6.1
+22.0,Male,India,Undergraduate,Whatsapp,Networking,6.0,203.0,1.0,2.0,7.0,Very High,6.1
 19.0,Female,India,Undergraduate,Whatsapp,Education,7.0,231.0,1.0,2.0,6.0,Very High,5.0
 23.0,Male,Other,Graduate,Tiktok,Entertainment,4.0,139.0,5.0,1.0,9.0,Medium,7.4
 22.0,Female,India,Undergraduate,Youtube,Education,7.0,247.0,1.0,0.0,5.0,Very High,4.7
@@ -2922,7 +2922,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 21.0,Male,Other,Undergraduate,Linkedin,Education,8.0,253.0,1.0,1.0,6.0,Very High,5.3
 20.0,Male,Canada,Undergraduate,Linkedin,Education,4.0,144.0,4.0,2.0,7.0,Medium,6.7
 22.0,Male,unknown,Undergraduate,Linkedin,Education,6.0,201.0,2.0,2.0,5.0,Very High,5.1
-19.0,Female,Bangladesh,Undergraduate,Instagram,Entertainment,25.0,154.0,2.0,2.0,7.0,High,5.2
+19.0,Female,Bangladesh,Undergraduate,Instagram,Entertainment,5.0,154.0,2.0,2.0,7.0,High,5.2
 22.0,Female,Australia,Undergraduate,Tiktok,Entertainment,5.0,225.0,1.0,1.0,5.0,Very High,4.2
 20.0,Female,Australia,Undergraduate,Facebook,Networking,4.0,150.0,5.0,2.0,7.0,Medium,6.9
 23.0,Female,Other,Graduate,Linkedin,Education,2.0,78.0,8.0,3.0,8.0,Low,7.6
@@ -2953,7 +2953,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 21.0,Female,Unknown,Undergraduate,Youtube,Education,3.0,94.0,6.0,3.0,7.0,Low,7.1
 23.0,Female,Iraq,Undergraduate,Instagram,Education,3.0,100.0,4.0,2.0,7.0,Medium,6.1
 19.0,Male,Ireland,Undergraduate,Instagram,Entertainment,6.0,189.0,2.0,2.0,5.0,Very High,4.8
--5.0,Male,Denmark,Undergraduate,Facebook,Networking,3.0,116.0,6.0,3.0,8.0,Medium,8.0
+21.0,Male,Denmark,Undergraduate,Facebook,Networking,3.0,116.0,6.0,3.0,8.0,Medium,8.0
 18.0,Male,Other,High School,Snapchat,Entertainment,7.0,220.0,1.0,2.0,5.0,Very High,6.1
 22.0,Male,Australia,Undergraduate,Youtube,Education,6.0,210.0,1.0,2.0,6.0,Very High,6.1
 19.0,Female,Other,Undergraduate,Youtube,Education,7.0,329.0,1.0,1.0,5.0,Very High,4.8
@@ -2986,8 +2986,8 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 21.0,Male,Other,Undergraduate,Facebook,Networking,5.0,170.0,4.0,3.0,6.0,High,6.4
 20.0,Male,Other,Undergraduate,Instagram,Entertainment,5.0,172.0,3.0,2.0,7.0,Medium,6.1
 20.0,Female,Australia,Undergraduate,Snapchat,Entertainment,8.0,235.0,1.0,1.0,5.0,Very High,4.9
-21.0,Male,Denmark,Undergraduate,Facebook,Networking,5.0,329.0,4.0,3.0,25.0,Medium,7.8
-19.0,Male,Other,Undergraduate,Tiktok,Entertainment,5.0,329.0,3.0,2.0,40.0,High,6.3
+21.0,Male,Denmark,Undergraduate,Facebook,Networking,5.0,329.0,4.0,3.0,7.0,Medium,7.8
+19.0,Male,Other,Undergraduate,Tiktok,Entertainment,5.0,329.0,3.0,2.0,7.0,High,6.3
 20.0,Femle,Australia,Undergraduate,Snapchat,Entertainment,7.0,235.0,1.0,2.0,5.0,Very High,4.8
 22.0,Male,Denmark,Undergraduate,Facebook,Networking,3.0,117.0,5.0,3.0,9.0,Low,7.9
 20.0,Female,Netherlands,Undergraduate,Instagram,Entertainment,5.0,154.0,3.0,3.0,7.0,Medium,7.9
@@ -3036,7 +3036,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 19.0,unknown,USA,Undergraduate,Linkedin,Education,6.0,171.0,1.0,2.0,5.0,High,4.8
 20.0,Female,Sri Lanka,Undergraduate,Facebook,Networking,5.0,172.0,3.0,2.0,8.0,High,6.8
 22.0,FEMALE,Ireland,Undergraduate,Twitter,News,6.0,206.0,3.0,2.0,7.0,High,5.9
-999.0,Male,India,Undergraduate,Whatsapp,News,6.0,224.0,3.0,2.0,6.0,Medium,4.9
+21.0,Male,India,Undergraduate,Whatsapp,News,6.0,224.0,3.0,2.0,6.0,Medium,4.9
 20.0,Female,Other,Undergraduate,Youtube,Education,3.0,107.0,5.0,2.0,8.0,Low,7.5
 21.0,Female,India,Undergraduate,Tiktok,Entertainment,3.0,95.0,6.0,2.0,7.0,Low,7.6
 20.0,Female,Australia,Undergraduate,Instagram,Entertainment,4.0,170.0,3.0,3.0,7.0,Medium,7.1
@@ -3112,7 +3112,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 24.0,Female,Other,Graduate,Youtube,Education,8.0,229.0,1.0,2.0,6.0,Very High,6.1
 21.0,Male,Other,Undergraduate,Facebook,Networking,6.0,209.0,3.0,0.0,6.0,Very High,6.3
 19.0,Female,USA,Undergraduate,Linkedin,Education,3.0,115.0,5.0,3.0,9.0,Low,7.7
--5.0,Female,Australia,High School,Linkedin,Education,6.0,202.0,1.0,2.0,6.0,Very High,5.6
+21.0,Female,Australia,High School,Linkedin,Education,6.0,202.0,1.0,2.0,6.0,Very High,5.6
 21.0,Male,Italy,Undergraduate,Tiktok,Entertainment,5.0,175.0,3.0,2.0,7.0,High,4.7
 18.0,Male,Other,High School,Snapchat,Entertainment,5.0,166.0,4.0,2.0,6.0,Medium,6.8
 21.0,Male,Germany,Undergraduate,Instagram,Entertainment,4.0,134.0,4.0,3.0,7.0,Very High,8.5
@@ -3239,7 +3239,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 19.0,Female,Singapore,Undergraduate,Tiktok,Entertainment,6.0,196.0,3.0,2.0,6.0,High,6.0
 21.0,Male,Canada,Undergraduate,Instagram,Entertainment,5.0,185.0,2.0,1.0,7.0,High,5.7
 20.0,Female,France,Undergraduate,Instagram,Entertainment,3.0,124.0,6.0,3.0,9.0,Low,7.2
-999.0,male,Canada,Undergraduate,Instagram,Entertainment,5.0,329.0,4.0,2.0,7.0,High,6.1
+21.0,male,Canada,Undergraduate,Instagram,Entertainment,5.0,329.0,4.0,2.0,7.0,High,6.1
 21.0,Male,Other,Undergraduate,Youtube,Education,6.0,200.0,2.0,1.0,5.0,Very High,4.1
 23.0,Male,Other,Graduate,Youtube,Education,4.0,150.0,4.0,3.0,7.0,Medium,6.4
 22.0,Female,Other,Undergraduate,Facebook,Networking,3.0,97.0,5.0,3.0,7.0,Low,7.3
@@ -3291,11 +3291,11 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 21.0,Female,Turkey,Undergraduate,Tiktok,Entertainment,7.0,234.0,1.0,2.0,6.0,Very High,4.8
 22.0,Male,Russia,Undergraduate,Vkontakte,Entertainment,4.0,126.0,5.0,2.0,8.0,Medium,6.8
 20.0,Female,UAE,Undergraduate,Instagram,Entertainment,6.0,188.0,1.0,2.0,7.0,Very High,5.0
-23.0,Female,Other,Graduate,Tiktok,Entertainment,99.0,191.0,1.0,2.0,6.0,High,5.5
+23.0,Female,Other,Graduate,Tiktok,Entertainment,5.0,191.0,1.0,2.0,6.0,High,5.5
 21.0,Male,Vietnam,Undergraduate,Facebook,Networking,4.0,116.0,5.0,2.0,6.0,Medium,6.8
 20.0,Female,UK,Undergraduate,Twitter,News,6.0,190.0,1.0,1.0,7.0,High,5.0
 19.0,Female,Other,Undergraduate,Youtube,Education,2.0,114.0,4.0,3.0,9.0,Low,7.6
-22.0,Male,New Zealand,Undergraduate,Instagram,Entertainment,4.0,161.0,2.0,30.0,8.0,Medium,7.0
+22.0,Male,New Zealand,Undergraduate,Instagram,Entertainment,4.0,161.0,2.0,2.0,8.0,Medium,7.0
 22.0,Female,Ireland,Undergraduate,Instagram,Entertainment,6.0,184.0,1.0,1.0,6.0,High,5.9
 18.0,Male,Other,High School,Linkedin,Education,7.0,232.0,1.0,0.0,5.0,Very High,5.5
 20.0,Female,Spain,Undergraduate,Tiktok,Entertainment,4.0,329.0,3.0,3.0,8.0,Medium,5.9
@@ -3316,7 +3316,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 18.0,Female,UK,High School,Facebook,Networking,7.0,223.0,1.0,2.0,6.0,Very High,4.7
 20.0,Male,Other,Undergraduate,Tiktok,Entertainment,4.0,141.0,3.0,3.0,7.0,Low,7.9
 22.0,Male,Pakistan,Undergraduate,Instagram,Entertainment,4.0,150.0,4.0,1.0,6.0,High,4.9
-21.0,Male,Australia,Undergraduate,Instagram,Education,7.0,100000.0,2.0,1.0,6.0,Very High,4.8
+21.0,Male,Australia,Undergraduate,Instagram,Education,7.0,175.0,2.0,1.0,6.0,Very High,4.8
 20.0,Female,Japan,Undergraduate,Twitter,News,5.0,139.0,4.0,2.0,7.0,High,7.9
 20.0,Female,Other,Undergraduate,Facebook,Networking,6.0,182.0,3.0,2.0,6.0,High,5.0
 21.0,Female,Finland,Undergraduate,Instagram,Entertainment,4.0,151.0,3.0,3.0,8.0,Medium,6.9
@@ -3378,7 +3378,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 19.0,Male,Singapore,Phd,Tiktok,Entertainment,6.0,183.0,4.0,2.0,7.0,High,6.2
 24.0,Male,South Africa,Graduate,Linkedin,Education,2.0,113.0,6.0,3.0,0.0,Medium,8.3
 19.0,Female,Switzerland,Undergraduate,Instagram,Entertainment,3.0,121.0,6.0,3.0,8.0,Low,7.8
-999.0,Male,Unknown,Undergraduate,Tiktok,Entertainment,6.0,196.0,3.0,2.0,5.0,Very High,5.1
+21.0,Male,Unknown,Undergraduate,Tiktok,Entertainment,6.0,196.0,3.0,2.0,5.0,Very High,5.1
 21.0,Male,Other,Graduate,Twitter,News,8.0,245.0,1.0,-0.0,6.0,Very High,4.4
 22.0,Male,Other,Undergraduate,Snapchat,Entertainment,7.0,226.0,1.0,2.0,5.0,Very High,4.8
 18.0,Female,Other,High School,Twitter,News,6.0,197.0,2.0,2.0,7.0,High,5.4
@@ -3406,7 +3406,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 21.0,Male,India,Undergraduate,Whatsapp,News,7.0,224.0,3.0,2.0,6.0,Very High,5.0
 24.0,Male,Other,Graduate,Tiktok,Entertainment,4.0,125.0,5.0,1.0,6.0,Low,5.8
 22.0,Male,Canad,Undergraduate,Unknown,Entertainment,6.0,215.0,2.0,2.0,6.0,High,4.7
-24.0,Male,Other,Graduate,Instagram,Entertainment,6.0,166.0,4.0,30.0,6.0,High,6.8
+24.0,Male,Other,Graduate,Instagram,Entertainment,6.0,166.0,4.0,2.0,6.0,High,6.8
 22.0,Male,unknown,Undergraduate,Instagram,Entertainment,4.0,139.0,4.0,1.0,8.0,Medium,4.9
 20.0,Female,UNITED STATES,Undergraduate,Snapchat,Entertainment,5.0,171.0,3.0,3.0,6.0,High,5.8
 19.0,Female,India,Undergraduate,Whatsapp,Entertainment,7.0,222.0,1.0,2.0,6.0,Very High,4.6
@@ -3415,7 +3415,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 19.0,Female,Brazil,Undergraduate,Whatsapp,Education,6.0,198.0,1.0,2.0,7.0,Very High,5.9
 19.0,Male,India,Undergraduate,X (Twitter),Entertainment,7.0,329.0,1.0,2.0,6.0,Very High,3.9
 18.0,Female,Other,High School,Twitter,News,6.0,201.0,3.0,2.0,5.0,Very High,5.7
-150.0,Female,Japan,Undergraduate,Line,Networking,5.0,135.0,4.0,2.0,8.0,High,8.0
+21.0,Female,Japan,Undergraduate,Line,Networking,5.0,135.0,4.0,2.0,8.0,High,8.0
 24.0,Female,Poland,Graduate,Tiktok,Entertainment,6.0,197.0,2.0,1.0,7.0,Very High,5.2
 22.0,Male,Canada,Undergraduate,Tiktok,Entertainment,4.0,163.0,3.0,2.0,8.0,High,5.7
 19.0,Female,Ireland,Undergraduate,Instagram,Entertainment,6.0,199.0,1.0,2.0,5.0,Very High,5.2
@@ -3426,7 +3426,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 19.0,Female,USA,Undergraduate,Instagram,Entertainment,7.0,230.0,2.0,1.0,5.0,Very High,3.8
 21.0,Male,Panama,Undergraduate,Facebook,Networking,3.0,115.0,3.0,2.0,7.0,Very High,6.8
 19.0,Female,Bangladesh,Undergraduate,Instagram,Entertainment,5.0,149.0,2.0,1.0,7.0,Medium,5.2
-999.0,Male,UK,Graduate,Instagram,Entertainment,3.0,126.0,5.0,2.0,8.0,Medium,7.1
+21.0,Male,UK,Graduate,Instagram,Entertainment,3.0,126.0,5.0,2.0,8.0,Medium,7.1
 21.0,Male,United States ,Undergraduate,Facebook,Networking,6.0,203.0,1.0,2.0,6.0,High,5.0
 22.0,Male,Other,Undergraduate,Youtube,Education,6.0,199.0,2.0,3.0,7.0,High,5.9
 20.0,Female,Germany,Undergraduate,Linkedin,Education,3.0,124.0,4.0,2.0,8.0,Low,6.9
@@ -3491,7 +3491,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 20.0,Male,Australia,Undergraduate,Snapchat,Entertainment,6.0,182.0,2.0,1.0,6.0,Very High,4.8
 23.0,Female,Other,Graduate,Youtube,Education,3.0,119.0,6.0,3.0,7.0,Medium,6.1
 21.0,Male,Canada,Undergraduate,Tiktok,Entertainment,7.0,329.0,1.0,1.0,4.0,Very High,4.9
-21.0,Male,USA,Undergraduate,Snapchat,Entertainment,4.0,126.0,5.0,-1.0,7.0,Low,7.8
+21.0,Male,USA,Undergraduate,Snapchat,Entertainment,4.0,126.0,5.0,2.0,7.0,Low,7.8
 22.0,Male,Pakistan,Undergraduate,Instagram,Entertainment,4.0,139.0,3.0,1.0,8.0,Medium,5.3
 22.0,Female,China,Undergraduate,Wechat,News,6.0,169.0,4.0,2.0,6.0,High,6.0
 19.0,Female,Netherlands,Undergraduate,Tiktok,Entertainment,5.0,329.0,3.0,1.0,8.0,Medium,8.5
@@ -3573,7 +3573,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 22.0,Female,Other,Undergraduate,Tiktok,Entertainment,8.0,215.0,1.0,2.0,5.0,Very High,5.9
 21.0,Male,Italy,Undergraduate,Instagram,Entertainment,5.0,177.0,4.0,2.0,7.0,Medium,5.2
 21.0,Male,Other,Undergraduate,Twitter,News,8.0,229.0,1.0,1.0,5.0,Very High,3.8
-18.0,Male,Other,High School,Snapchat,Entertainment,2.0,86.0,6.0,30.0,8.0,Low,7.4
+18.0,Male,Other,High School,Snapchat,Entertainment,2.0,86.0,6.0,2.0,8.0,Low,7.4
 22.0,Male,China,Undergraduate,Wechat,News,4.0,148.0,4.0,2.0,8.0,Medium,7.2
 22.0,Male,Afghanistan,Undergraduate,YouTube,Education,3.0,132.0,4.0,4.0,7.0,Medium,6.7
 19.0,Female,Ireland,Undergraduate,Instagram,Entertainment,3.0,118.0,3.0,2.0,8.0,Low,6.7
@@ -3589,7 +3589,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 21.0,Female,Germany,Undergraduate,Snapchat,Socializing,8.0,235.0,2.0,2.0,5.0,Very High,5.3
 21.0,Female,Other,Undergraduate,Snapchat,Entertainment,6.0,165.0,2.0,1.0,6.0,High,6.5
 21.0,Female,UK,Undergraduate,Facebook,Entertainment,8.0,235.0,1.0,2.0,6.0,Very High,4.7
-20.0,Female,unknown,Undergraduate,TikTok,Entertainment,6.0,193.0,3.0,2.0,40.0,High,6.1
+20.0,Female,unknown,Undergraduate,TikTok,Entertainment,6.0,193.0,3.0,2.0,7.0,High,6.1
 22.0,Male,Other,Undergraduate,Instagram,Entertainment,2.0,101.0,3.0,2.0,7.0,Medium,8.1
 18.0,Male,Other,High School,Linkedin,Education,6.0,204.0,3.0,2.0,6.0,High,6.1
 21.0,M,Canada,Undergraduate,Instagram,Entertainment,3.0,87.0,4.0,3.0,7.0,Low,8.3
@@ -3622,7 +3622,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 19.0,Female,Japan,Undergraduate,Line,News,3.0,139.0,3.0,2.0,8.0,Low,8.1
 19.0,Female,Japan,Undergraduate,Line,Education,3.0,329.0,5.0,2.0,8.0,Medium,8.3
 24.0,Male,Canada,Graduate,Tiktok,Entertainment,3.0,123.0,5.0,2.0,8.0,Medium,8.1
-20.0,Female,Other,Undergraduate,Facebook,Networking,3.0,100000.0,5.0,2.0,8.0,Medium,8.5
+20.0,Female,Other,Undergraduate,Facebook,Networking,3.0,175.0,5.0,2.0,8.0,Medium,8.5
 22.0,Male,Other,Undergraduate,Instagram,News,6.0,199.0,2.0,1.0,6.0,High,7.1
 20.0,Male,Spain,Undergraduate,Facebook,Education,7.0,211.0,1.0,1.0,6.0,Low,5.0
 19.0,Male,USA,Undergraduate,Unknown,News,4.0,132.0,4.0,3.0,6.0,Very High,6.0
@@ -3693,7 +3693,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 20.0,Female,india,Undergraduate,Instagram,Entertainment,4.0,150.0,5.0,2.0,8.0,Low,8.3
 22.0,Male,india,Undergraduate,Twitter,News,4.0,159.0,4.0,2.0,8.0,Very High,8.5
 23.0,Female,India,Graduate,Facebook,Networking,3.0,95.0,4.0,3.0,7.0,Low,8.8
-20.0,Female,France,Undergraduate,Instagram,Entertainment,-2.0,171.0,3.0,2.0,7.0,Very High,7.2
+20.0,Female,France,Undergraduate,Instagram,Entertainment,5.0,171.0,3.0,2.0,7.0,Very High,7.2
 23.0,Female,Other,Graduate,Instagram,Entertainment,7.0,225.0,1.0,2.0,6.0,Very High,5.4
 21.0,Male,Canada,Undergraduate,Youtube,Entertainment,4.0,146.0,6.0,1.0,9.0,Low,8.7
 18.0,Male,Other,High School,Instagram,Entertainment,8.0,244.0,1.0,1.0,6.0,Very High,4.6
@@ -3750,9 +3750,9 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 22.0,Male,Other,Undergraduate,Instagram,Entertainment,4.0,176.0,3.0,2.0,6.0,High,6.9
 20.0,Male,Other,Undergraduate,Linkedin,Education,2.0,89.0,5.0,3.0,7.0,Low,7.6
 18.0,Male,Other,High School,Linkedin,Education,7.0,242.0,1.0,1.0,5.0,Very High,4.0
-23.0,Male,Germany,Graduate,Tiktok,Entertainment,3.0,106.0,6.0,3.0,25.0,Low,7.6
+23.0,Male,Germany,Graduate,Tiktok,Entertainment,3.0,106.0,6.0,3.0,7.0,Low,7.6
 18.0,Male,Other,High School,Snapchat,Entertainment,6.0,172.0,2.0,2.0,6.0,High,6.0
-20.0,Male,Russia,Undergraduate,Instagram,Entertainment,7.0,213.0,40.0,1.0,6.0,Very High,4.0
+20.0,Male,Russia,Undergraduate,Instagram,Entertainment,7.0,213.0,3.0,1.0,6.0,Very High,4.0
 19.0,Female,unknown,Undergraduate,Instagram,Entertainment,4.0,138.0,4.0,2.0,8.0,High,7.1
 22.0,Male,New Zealand,Undergraduate,Instagram,Entertainment,4.0,162.0,4.0,1.0,8.0,Low,7.2
 24.0,Male,Sweden,Graduate,Linkedin,Education,2.0,112.0,7.0,3.0,8.0,Low,7.9
@@ -3762,7 +3762,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 23.0,Female,Other,Graduate,Facebook,Networking,8.0,329.0,1.0,1.0,5.0,Very High,4.7
 20.0,Male,Cyprus,Undergraduate,Facebook,Networking,4.0,139.0,4.0,2.0,7.0,High,7.0
 18.0,Femle,Other,High School,Instagram,Entertainment,8.0,221.0,3.0,2.0,5.0,Very High,5.5
-20.0,Female,Other,Undergraduate,Twitter,News,6.0,100000.0,1.0,2.0,5.0,Very High,5.7
+20.0,Female,Other,Undergraduate,Twitter,News,6.0,175.0,1.0,2.0,5.0,Very High,5.7
 21.0,Female,USA,Undergraduate,Snapchat,Entertainment,6.0,181.0,3.0,1.0,5.0,High,6.3
 18.0,Femle,Other,High School,Tiktok,Entertainment,8.0,329.0,1.0,2.0,6.0,Very High,4.5
 21.0,Male,Canada,Undergraduate,Instagram,Entertainment,4.0,182.0,3.0,2.0,7.0,Medium,7.1
@@ -3803,7 +3803,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 19.0,Female,Sri Lanka,Undergraduate,Facebook,Networking,5.0,159.0,4.0,1.0,9.0,Medium,7.2
 22.0,Femle,Russia,Undergraduate,Vkontakte,Education,4.0,157.0,6.0,2.0,8.0,Medium,6.8
 21.0,Male,Canada,Undergraduate,Instagram,Entertainment,5.0,181.0,2.0,2.0,7.0,High,6.2
-20.0,Female,Sri Lanka,Undergraduate,Facebook,Networking,4.0,100000.0,3.0,3.0,8.0,Medium,6.7
+20.0,Female,Sri Lanka,Undergraduate,Facebook,Networking,4.0,175.0,3.0,3.0,8.0,Medium,6.7
 18.0,Male,Other,High School,Instagram,Entertainment,4.0,119.0,4.0,2.0,6.0,Medium,6.8
 20.0,Male,Nepal,Graduate,Facebook,Networking,4.0,144.0,4.0,1.0,8.0,High,7.3
 24.0,Male,Other,Graduate,Snapchat,Entertainment,7.0,219.0,4.0,1.0,7.0,Very High,5.1
@@ -3825,7 +3825,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 21.0,Female,Germany,Undergraduate,Snapchat,Entertainment,8.0,244.0,1.0,1.0,5.0,Very High,3.7
 22.0,Male,Bangladesh,Undergraduate,Facebook,Networking,5.0,172.0,3.0,2.0,7.0,High,4.6
 22.0,Female,Other,Undergraduate,Youtube,Education,5.0,140.0,4.0,1.0,6.0,Medium,6.1
-21.0,Male,Canada,Undergraduate,Instagram,Entertainment,4.0,-10.0,3.0,2.0,8.0,High,6.0
+21.0,Male,Canada,Undergraduate,Instagram,Entertainment,4.0,175.0,3.0,2.0,8.0,High,6.0
 21.0,Female,Ireland,Undergraduate,Instagram,Entertainment,4.0,120.0,4.0,2.0,9.0,Low,7.0
 22.0,Male,Nepal,Undergraduate,Facebook,Networking,4.0,128.0,4.0,2.0,8.0,Medium,6.9
 19.0,FEMALE,India,Undergraduate,Instagram,Networking,4.0,120.0,4.0,2.0,9.0,Medium,7.7
@@ -3946,14 +3946,14 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 19.0,Female,Russia,Undergraduate,Instagram,Entertainment,7.0,204.0,1.0,1.0,6.0,Very High,3.8
 23.0,Female,Other,Graduate,Snapchat,Entertainment,6.0,171.0,2.0,2.0,7.0,High,6.1
 24.0,Female,Other,Graduate,Youtube,Education,7.0,242.0,1.0,2.0,5.0,Very High,4.7
-21.0,Female,Canada,Phd,Instagram,Entertainment,3.0,329.0,6.0,-1.0,0.0,Low,7.1
+21.0,Female,Canada,Phd,Instagram,Entertainment,3.0,329.0,6.0,2.0,0.0,Low,7.1
 22.0,Male,Nepal,Undergraduate,Facebook,Networking,4.0,142.0,4.0,2.0,8.0,Low,6.9
 23.0,Male,India,Graduate,Instagram,Work,2.0,81.0,4.0,2.0,8.0,Low,7.0
 21.0,Male,USA,Undergraduate,Youtube,Education,7.0,237.0,1.0,1.0,6.0,Very High,4.8
 23.0,Male,Other,Graduate,Instagram,Entertainment,4.0,121.0,4.0,2.0,6.0,Medium,6.9
 19.0,Female,Japan,Undergraduate,Line,Entertainment,5.0,134.0,4.0,2.0,8.0,Low,7.9
 21.0,Male,Australia,Undergraduate,Tiktok,Entertainment,7.0,225.0,1.0,2.0,7.0,Very High,5.9
-22.0,Male,Germany,Undergraduate,Facebook,Networking,4.0,100000.0,4.0,2.0,8.0,Medium,7.8
+22.0,Male,Germany,Undergraduate,Facebook,Networking,4.0,175.0,4.0,2.0,8.0,Medium,7.8
 20.0,Female,Italy,Undergraduate,Instagram,Entertainment,5.0,166.0,3.0,1.0,8.0,Medium,6.6
 19.0,Female,Other,Undergraduate,Instagram,Entertainment,3.0,130.0,3.0,2.0,8.0,Medium,7.7
 23.0,Male,India,Phd,Tiktok,Entertainment,2.0,113.0,6.0,3.0,7.0,Medium,8.9
@@ -4107,7 +4107,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 22.0,Male,unknown,Undergraduate,Instagram,Entertainment,4.0,125.0,4.0,2.0,8.0,Medium,7.8
 18.0,Femle,Other,High School,Linkedin,Education,7.0,242.0,1.0,0.0,5.0,Very High,4.2
 18.0,Male,Other,High School,Snapchat,Entertainment,3.0,102.0,8.0,3.0,7.0,Medium,8.3
-150.0,Female,Spain,Undergraduate,Instagram,Education,4.0,143.0,3.0,3.0,8.0,Medium,5.8
+21.0,Female,Spain,Undergraduate,Instagram,Education,4.0,143.0,3.0,3.0,8.0,Medium,5.8
 23.0,Female,India,Graduate,Youtube,Education,8.0,215.0,1.0,1.0,5.0,Very High,4.8
 19.0,Female,Ireland,Undergraduate,Instagram,Entertainment,4.0,120.0,4.0,2.0,8.0,Low,6.8
 22.0,Male,Turkey,Undergraduate,Tiktok,Entertainment,4.0,134.0,3.0,2.0,8.0,Medium,6.0
@@ -4217,8 +4217,8 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 21.0,Male,Turkey,Undergraduate,Instagram,Entertainment,5.0,176.0,3.0,2.0,7.0,High,6.2
 21.0,Female,Monaco,Undergraduate,Instagram,Entertainment,4.0,154.0,4.0,3.0,6.0,High,6.3
 23.0,Male,India,Graduate,Tiktok,Entertainment,2.0,113.0,6.0,3.0,7.0,Medium,8.4
-22.0,Female,Other,Undergraduate,Tiktok,Entertainment,99.0,185.0,2.0,2.0,6.0,Medium,6.8
-21.0,Male,Japan,Undergraduate,Twitter,News,-2.0,160.0,5.0,2.0,8.0,Medium,8.1
+22.0,Female,Other,Undergraduate,Tiktok,Entertainment,5.0,185.0,2.0,2.0,6.0,Medium,6.8
+21.0,Male,Japan,Undergraduate,Twitter,News,5.0,160.0,5.0,2.0,8.0,Medium,8.1
 19.0,Female,India,Undergraduate,Instagram,Entertainment,7.0,225.0,1.0,2.0,6.0,Very High,3.9
 20.0,Male,Other,Graduate,Twitter,News,8.0,222.0,1.0,1.0,5.0,Very High,5.4
 21.0,Male,Mexico,Undergraduate,Whatsapp,Networking,7.0,219.0,1.0,1.0,6.0,Very High,6.0
@@ -4290,7 +4290,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 19.0,Female,Japan,Undergraduate,Line,Education,4.0,152.0,5.0,2.0,8.0,Low,8.0
 23.0,Male,Sri Lanka,Undergraduate,Linkedin,Education,3.0,107.0,4.0,2.0,7.0,Low,8.1
 20.0,Femle,Spain,Undergraduate,Tiktok,Entertainment,5.0,191.0,3.0,1.0,7.0,High,6.1
-999.0,Female,Pakistan,Undergraduate,Instagram,Entertainment,5.0,169.0,2.0,2.0,6.0,High,5.2
+21.0,Female,Pakistan,Undergraduate,Instagram,Entertainment,5.0,169.0,2.0,2.0,6.0,High,5.2
 21.0,Male,New Zealand,Undergraduate,Youtube,Education,3.0,159.0,4.0,2.0,7.0,Medium,6.1
 24.0,Female,Other,Graduate,Twitter,News,4.0,160.0,4.0,3.0,6.0,Medium,6.3
 21.0,Male, India,Undergraduate,Whatsapp,Education,6.0,188.0,3.0,1.0,7.0,Very High,5.3
@@ -4305,7 +4305,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 23.0,Female,Other,Undergraduate,Linkedin,Education,2.0,86.0,5.0,2.0,8.0,Low,9.1
 19.0,Femle,Nepal,Undergraduate,Tiktok,Entertainment,4.0,162.0,4.0,2.0,7.0,Medium,7.1
 19.0,Female,Canada,Undergraduate,Instagram,Entertainment,6.0,191.0,2.0,1.0,6.0,High,6.3
-21.0,Female,Other,High School,Facebook,Networking,7.0,219.0,1.0,-1.0,5.0,Very High,6.0
+21.0,Female,Other,High School,Facebook,Networking,7.0,219.0,1.0,2.0,5.0,Very High,6.0
 24.0,Female,Other,Graduate,Youtube,Education,3.0,149.0,4.0,2.0,8.0,Low,8.4
 24.0,Female,UNITED STATES,Graduate,Instagram,Entertainment,3.0,133.0,5.0,2.0,9.0,Medium,8.8
 20.0,M,Other,Undergraduate,Instagram,Entertainment,5.0,207.0,1.0,0.0,6.0,Very High,4.6
@@ -4315,7 +4315,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 22.0,Female,Other,Undergraduate,Instagram,Entertainment,8.0,257.0,1.0,1.0,5.0,High,4.1
 18.0,Female,Other,High School,Youtube,Education,7.0,216.0,2.0,2.0,5.0,Very High,4.3
 22.0,Male,Nepal,Undergraduate,Facebook,Networking,4.0,137.0,3.0,2.0,8.0,Medium,7.0
-19.0,Female,USA,Undergraduate,Instagram,Entertainment,8.0,239.0,1.0,30.0,5.0,Very High,4.9
+19.0,Female,USA,Undergraduate,Instagram,Entertainment,8.0,239.0,1.0,2.0,5.0,Very High,4.9
 21.0,Female,Other,Undergraduate,Linkedin,Education,4.0,145.0,2.0,3.0,7.0,Medium,6.0
 22.0,Male,Turkey,Undergraduate,YouTube,Entertainment,4.0,329.0,4.0,2.0,8.0,Medium,5.9
 22.0,Female,Other,Undergraduate,Twitter,News,7.0,204.0,1.0,1.0,5.0,Very High,4.3
@@ -4355,7 +4355,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 21.0,Male,Turkey,Undergraduate,Instagram,Entertainment,6.0,168.0,3.0,2.0,7.0,Very High,5.7
 19.0,Male,Other,Undergraduate,Instagram,Entertainment,3.0,94.0,5.0,2.0,8.0,Low,6.1
 19.0,Male,USA,Undergraduate,Tiktok,Entertainment,6.0,228.0,2.0,2.0,6.0,Very High,5.0
-20.0,Male,Other,Undergraduate,Facebook,Networking,7.0,-1.0,3.0,-0.0,4.0,Very High,4.5
+20.0,Male,Other,Undergraduate,Facebook,Networking,7.0,175.0,3.0,-0.0,4.0,Very High,4.5
 18.0,Female,Canada,High School,Youtube,Education,7.0,228.0,1.0,1.0,5.0,Medium,5.2
 20.0,Female,Other,Graduate,Youtube,Education,6.0,178.0,1.0,1.0,5.0,Very High,4.1
 21.0,Male,Canada,Undergraduate,Youtube,Education,3.0,151.0,4.0,2.0,6.0,Very High,6.0
@@ -4398,7 +4398,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 21.0,Male,Pakistan,Undergraduate,Instagram,Entertainment,5.0,176.0,3.0,2.0,7.0,High,4.9
 20.0,Female,Germany,Undergraduate,Linkedin,Education,3.0,124.0,4.0,2.0,9.0,Low,6.1
 19.0,Male,USA,Undergraduate,Tiktok,Other,8.0,220.0,1.0,1.0,5.0,Very High,4.4
--5.0,Female,Other,Undergraduate,Tiktok,Entertainment,8.0,260.0,1.0,2.0,6.0,Very High,5.6
+21.0,Female,Other,Undergraduate,Tiktok,Entertainment,8.0,260.0,1.0,2.0,6.0,Very High,5.6
 21.0,Female,Other,Undergraduate,Tiktok,Entertainment,7.0,329.0,1.0,2.0,6.0,High,5.6
 18.0,Male,Australia,High School,Twitter,News,4.0,143.0,3.0,1.0,6.0,High,6.5
 21.0,Male,Other,Undergraduate,Tiktok,Entertainment,4.0,122.0,4.0,2.0,8.0,Medium,7.5
@@ -4448,7 +4448,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 21.0,Male,New Zealand,Undergraduate,Youtube,Education,4.0,159.0,4.0,3.0,7.0,Medium,7.3
 20.0,Female,Switzerland,Undergraduate,Instagram,Entertainment,5.0,128.0,5.0,2.0,8.0,Low,8.0
 19.0,male,Switzerland,Undergraduate,Instagram,Entertainment,3.0,129.0,5.0,2.0,8.0,Medium,8.1
-20.0,Female,United States ,Undergraduate,Youtube,Work,25.0,182.0,1.0,1.0,5.0,High,4.6
+20.0,Female,United States ,Undergraduate,Youtube,Work,5.0,182.0,1.0,1.0,5.0,High,4.6
 23.0,Female,Other,Graduate,Tiktok,Entertainment,2.0,90.0,5.0,2.0,8.0,Low,8.6
 24.0,Male,USA,Graduate,Twitter,News,5.0,169.0,3.0,2.0,7.0,Very High,5.6
 21.0,Female,India,Undergraduate,Facebook,Networking,4.0,142.0,3.0,2.0,8.0,High,7.0
@@ -4470,7 +4470,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 18.0,Female,Other,High School,Twitter,News,6.0,197.0,2.0,1.0,5.0,High,5.7
 18.0,Female,unknown,High School,Instagram,Entertainment,7.0,203.0,2.0,2.0,6.0,Very High,6.1
 21.0,Male,Other,High School,Instagram,Entertainment,5.0,166.0,4.0,2.0,7.0,Medium,6.9
-22.0,Female,Other,Undergraduate,Instagram,Entertainment,8.0,246.0,1.0,1.0,25.0,Very High,5.4
+22.0,Female,Other,Undergraduate,Instagram,Entertainment,8.0,246.0,1.0,1.0,7.0,Very High,5.4
 19.0,Male,Other,Undergraduate,Instagram,Education,8.0,252.0,2.0,-0.0,6.0,Very High,4.1
 22.0,Male,Nepal,Undergraduate,Tiktok,Entertainment,5.0,144.0,4.0,1.0,7.0,Medium,6.7
 21.0,Male,Other,Undergraduate,Instagram,Networking,4.0,134.0,5.0,2.0,7.0,Medium,6.5
@@ -4610,7 +4610,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 23.0,Female,Poland,Undergraduate,Instagram,Entertainment,6.0,188.0,1.0,2.0,6.0,High,5.2
 24.0,Male,Turkey,Graduate,Tiktok,Entertainment,7.0,218.0,1.0,2.0,6.0,Very High,5.2
 23.0,Female,Other,Graduate,Instagram,Entertainment,5.0,159.0,3.0,2.0,7.0,Medium,8.2
-19.0,Male,Other,Undergraduate,Instagram,Entertainment,3.0,121.0,40.0,2.0,9.0,Low,8.6
+19.0,Male,Other,Undergraduate,Instagram,Entertainment,3.0,121.0,3.0,2.0,9.0,Low,8.6
 20.0,Female,France,Undergraduate,Instagram,Entertainment,4.0,168.0,3.0,2.0,8.0,High,7.1
 23.0,Female,Canada,Graduate,Tiktok,Entertainment,5.0,167.0,3.0,2.0,7.0,High,6.9
 23.0,Male,USA,Graduate,Youtube,Education,5.0,176.0,3.0,2.0,7.0,High,6.6
@@ -4708,7 +4708,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 21.0,Female,India,Undergraduate,Facebook,Networking,4.0,142.0,4.0,2.0,8.0,Medium,7.3
 19.0,Female,Japan,Undergraduate,Line,Networking,3.0,133.0,5.0,2.0,8.0,Low,8.3
 20.0,Female,Pakistan,Undergraduate,Instagram,Education,5.0,152.0,5.0,2.0,6.0,Medium,4.7
-20.0,unknown,Other,Undergraduate,Facebook,Networking,7.0,241.0,25.0,2.0,6.0,Very High,5.5
+20.0,unknown,Other,Undergraduate,Facebook,Networking,7.0,241.0,3.0,2.0,6.0,Very High,5.5
 21.0,Male,unknown,Undergraduate,Instagram,Entertainment,4.0,146.0,4.0,2.0,7.0,Medium,6.3
 21.0,Female,Canad,Undergraduate,Tiktok,Entertainment,6.0,209.0,2.0,0.0,6.0,Very High,4.9
 18.0,M,unknown,High School,Instagram,Entertainment,3.0,121.0,6.0,2.0,8.0,Medium,8.4
@@ -4788,7 +4788,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 21.0,Female,Other,Undergraduate,Facebook,Networking,5.0,200.0,1.0,2.0,6.0,High,4.8
 20.0,Female,india,Undergraduate,Linkedin,Education,6.0,219.0,1.0,1.0,6.0,High,5.2
 22.0,Male,Canada,Undergraduate,Tiktok,Entertainment,4.0,157.0,4.0,1.0,8.0,Medium,6.9
-150.0,Male,Nepal,Undergraduate,Tiktok,Entertainment,4.0,134.0,3.0,3.0,8.0,Medium,7.5
+21.0,Male,Nepal,Undergraduate,Tiktok,Entertainment,4.0,134.0,3.0,3.0,8.0,Medium,7.5
 21.0,Male,UK,Undergraduate,Facebook,Networking,5.0,168.0,3.0,2.0,7.0,Medium,5.7
 19.0,Male,unknown,Undergraduate,Tiktok,Entertainment,6.0,196.0,3.0,1.0,6.0,Very High,6.2
 21.0,Male,Denmark,Undergraduate,Facebook,Networking,4.0,156.0,4.0,1.0,8.0,Medium,7.9
@@ -4843,7 +4843,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 24.0,Male,Other,Graduate,Instagram,Entertainment,2.0,104.0,7.0,3.0,8.0,Low,8.9
 22.0,Female,Other,Undergraduate,Snapchat,Entertainment,2.0,102.0,6.0,3.0,8.0,Medium,8.5
 20.0,Female,USA,Undergraduate,Tiktok,Entertainment,7.0,212.0,1.0,1.0,5.0,Very High,5.0
-22.0,Male,Other,Undergraduate,Tiktok,Entertainment,2.0,76.0,8.0,-1.0,8.0,Low,8.5
+22.0,Male,Other,Undergraduate,Tiktok,Entertainment,2.0,76.0,8.0,2.0,8.0,Low,8.5
 23.0,Female,Other,Graduate,Linkedin,Education,6.0,202.0,2.0,2.0,5.0,High,5.3
 22.0,Female,Spain,Undergraduate,Tiktok,Entertainment,6.0,210.0,2.0,1.0,6.0,Very High,4.9
 19.0,Female,Other,Undergraduate,Instagram,Entertainment,3.0,130.0,6.0,2.0,8.0,Medium,7.8
@@ -4893,7 +4893,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 22.0,Female,Other,Undergraduate,Snapchat,Entertainment,2.0,94.0,6.0,3.0,8.0,Low,7.6
 22.0,Male,Unknown,Undergraduate,Tiktok,Entertainment,4.0,145.0,2.0,2.0,4.0,High,6.1
 19.0,Male,Other,Undergraduate,Instagram,Entertainment,4.0,128.0,4.0,2.0,9.0,Medium,7.2
--5.0,Female,Lithuania,Undergraduate,Facebook,Work,3.0,122.0,5.0,1.0,7.0,High,6.7
+21.0,Female,Lithuania,Undergraduate,Facebook,Work,3.0,122.0,5.0,1.0,7.0,High,6.7
 22.0,Male,Denmark,Undergraduate,Facebook,Networking,3.0,110.0,6.0,3.0,9.0,Medium,7.9
 22.0,Male,Other,Undergraduate,Facebook,Networking,8.0,250.0,1.0,0.0,5.0,Very High,5.8
 19.0,Female,India,Undergraduate,Tiktok,Entertainment,6.0,203.0,1.0,1.0,7.0,High,6.1
@@ -4911,7 +4911,7 @@ Age,Gender,Country,Academic_Level,Most_Used_Platform,Purpose_Of_Use,Avg_Daily_Us
 19.0,unknown,USA,Undergraduate,Twitter,Entertainment,4.0,157.0,3.0,2.0,6.0,High,7.2
 18.0,Female,unknown,High School,Linkedin,Education,6.0,188.0,3.0,2.0,6.0,High,4.9
 23.0,Female,Other,Graduate,Tiktok,Entertainment,6.0,213.0,1.0,1.0,6.0,Very High,4.1
-19.0,Female,Singapore,Undergraduate,Tiktok,Entertainment,5.0,-10.0,3.0,2.0,7.0,High,6.0
+19.0,Female,Singapore,Undergraduate,Tiktok,Entertainment,5.0,175.0,3.0,2.0,7.0,High,6.0
 19.0,Male,Sri Lanka,Undergraduate,Tiktok,Entertainment,5.0,188.0,3.0,2.0,7.0,High,5.8
 19.0,Female,Other,Undergraduate,Youtube,Education,3.0,136.0,5.0,2.0,7.0,Unknown,9.0
 23.0,Male,Spain,Graduate,Facebook,Networking,7.0,193.0,1.0,1.0,6.0,Very High,6.1
